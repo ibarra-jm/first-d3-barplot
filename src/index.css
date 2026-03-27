@@ -16,6 +16,7 @@
   --mono: ui-monospace, Consolas, monospace;
 
   font: 18px/145% var(--sans);
+  color-scheme: light;
 }
 
 body {
